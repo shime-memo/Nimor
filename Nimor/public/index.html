@@ -1,0 +1,25 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Nimor</title>
+<link rel='manifest' href='manifest.json'>
+<link rel='stylesheet' href='style.css'>
+</head>
+<body>
+<div id='header'>Nimor
+  <div>
+    <button onclick='toggleTheme()'>🌙</button>
+    <button onclick='clearChat()'>Clear</button>
+  </div>
+</div>
+<div id='chat'></div>
+<div id='bar'>
+  <input id='msg' placeholder='Message...' autofocus>
+  <button onclick='send()'>Send</button>
+  <button onclick='voice()'>🎤</button>
+</div>
+<script src='app.js'></script>
+</body>
+</html>
